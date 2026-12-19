@@ -10,7 +10,7 @@
 
 ### Overview
 
-`lottomax_vector_pro.py` is a Python statistical simulation and telemetry script built for the **Canada Lotto Max (7 from 52, post-April 2026 format)**. It combines deterministic seed tokenization (`E41.337&Dd2EeMc2-->` via SHA-512), exponential recency decay, drought/gap rebound weighting, a 52×52 Markov transition matrix, and Monte Carlo candidate scoring. It then passes the top 3 diverse sets to the **Google Gemini API** (`gemini-3.5-flash-lite`) for concise statistical reasoning.
+`main.py` is a Python statistical simulation and telemetry script built for the **Canada Lotto Max (7 from 52, post-April 2026 format)**. It combines deterministic seed tokenization (`E41.337&Dd2EeMc2-->` via SHA-512), exponential recency decay, drought/gap rebound weighting, a 52×52 Markov transition matrix, and Monte Carlo candidate scoring. It then passes the top 3 diverse sets to the **Google Gemini API** (`gemini-3.5-flash-lite`) for concise statistical reasoning.
 
 > **Note:** Official lottery draws are independent, uniformly random events. This project is strictly for statistical exploration, algorithmic simulation, and educational entertainment.
 
@@ -37,7 +37,7 @@
 3. **Run the script:**
 
    ```bash
-   python lottomax_vector_pro.py
+   python main.py
    ```
 
 ### A Brief History of Python
@@ -60,7 +60,7 @@ Thank you for exploring and running `lottomax_vector_pro.py`! Special thanks to 
 
 ### Aperçu
 
-`lottomax_vector_pro.py` est un script Python de simulation statistique et de télémétrie conçu pour **Lotto Max Canada (7 numéros parmi 52, format post-avril 2026)**. Il combine la tokenisation déterministe de la graine (`E41.337&Dd2EeMc2-->` via SHA-512), une décroissance exponentielle de récence, un vecteur de rebond des écarts (drought), une matrice de transition de Markov 52×52 et une sélection par Monte-Carlo. Les 3 meilleures combinaisons diversifiées sont ensuite transmises à l’**API Google Gemini** (`gemini-3.5-flash-lite`) pour une analyse statistique concise.
+`main.py` est un script Python de simulation statistique et de télémétrie conçu pour **Lotto Max Canada (7 numéros parmi 52, format post-avril 2026)**. Il combine la tokenisation déterministe de la graine (`E41.337&Dd2EeMc2-->` via SHA-512), une décroissance exponentielle de récence, un vecteur de rebond des écarts (drought), une matrice de transition de Markov 52×52 et une sélection par Monte-Carlo. Les 3 meilleures combinaisons diversifiées sont ensuite transmises à l’**API Google Gemini** (`gemini-3.5-flash-lite`) pour une analyse statistique concise.
 
 > **Remarque :** Les tirages officiels de loterie sont des événements aléatoires et indépendants. Ce projet est strictement destiné à l’exploration statistique, à la simulation algorithmique et au divertissement éducatif.
 
@@ -87,7 +87,7 @@ Thank you for exploring and running `lottomax_vector_pro.py`! Special thanks to 
 3. **Exécuter le script :**
 
    ```bash
-   python lottomax_vector_pro.py
+   python main.py
    ```
 
 ### Brève histoire de Python
